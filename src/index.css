@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif SC", serif;
+  --font-body: "LXGW WenKai TC", sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-zen-ink: #1A1A1A;
+  --color-zen-muted: #8C8C8C;
+  --color-zen-excellent: #E6B84A;
+  --color-zen-normal: #AAB2A6;
+  --color-zen-bad: #2F3E4D;
+  --color-zen-bg: #FAFAFA;
+  --color-zen-surface: #F2F2F2;
+
+  --shadow-moonlight: 0px 20px 40px rgba(26, 26, 26, 0.04);
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+  @import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-screen-webfont@1.1.0/style.css');
+
+  body {
+    @apply bg-zen-bg text-zen-ink font-body antialiased;
+  }
+
+  .writing-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  .hairline-border {
+    border: 0.5px solid rgba(140, 140, 140, 0.2);
+  }
+}
+
+/* Custom scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
